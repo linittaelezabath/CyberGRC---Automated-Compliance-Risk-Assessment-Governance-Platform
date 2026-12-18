@@ -8,14 +8,6 @@ CyberGRC is a Python-powered Governance, Risk & Compliance (GRC) platform design
 
 Built for security engineers, GRC professionals, compliance teams, and organizations preparing for ISO 27001 certification.
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Streamlit-1.32%2B-FF4B4B?logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-1.32%2B-FF4B4B?logo=streamlit\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/SQLAlchemy-2.0%2B-D71F00?logo=sqlalchemy&logoColor=white](https://img.shields.io/badge/SQLAlchemy-2.0%2B-D71F00?logo=sqlalchemy\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/ISO-27001%3A2022-00599C](https://img.shields.io/badge/ISO-27001%3A2022-00599C)" />
-&#x20; \<img src="[https://img.shields.io/badge/License-MIT-green.svg](https://img.shields.io/badge/License-MIT-green.svg)" />
-&#x20; \<img src="[https://img.shields.io/badge/Tests-pytest-blue](https://img.shields.io/badge/Tests-pytest-blue)" />
-\</p>
 
 ---
 
