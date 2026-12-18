@@ -1,0 +1,33 @@
+{
+  "report_type": "aws_iam",
+  "generated_at": "2024-11-01T09:30:00Z",
+  "account_id": "123456789012",
+  "root_account": {"mfa_enabled": true, "access_keys": 0},
+  "policies": {
+    "password_min_length": 14,
+    "password_reuse": 24,
+    "password_max_age_days": 90
+  },
+  "users": [
+    {"username": "alice.admin", "mfa_enabled": true, "privileged": true, "last_login_days": 1,
+     "access_keys": [{"key_id": "AKIAIOSFODNN7EXAMPLE", "age_days": 42}]},
+    {"username": "bob.dev", "mfa_enabled": true, "privileged": false, "last_login_days": 3,
+     "access_keys": [{"key_id": "AKIAI44QH8DHBEXAMPLE", "age_days": 118}]},
+    {"username": "carol.ops", "mfa_enabled": false, "privileged": true, "last_login_days": 12,
+     "access_keys": []},
+    {"username": "dave.qa", "mfa_enabled": true, "privileged": false, "last_login_days": 5,
+     "access_keys": [{"key_id": "AKIAJ2EXAMPLE1234567", "age_days": 20}]},
+    {"username": "eve.analyst", "mfa_enabled": true, "privileged": false, "last_login_days": 2,
+     "access_keys": []},
+    {"username": "frank.sre", "mfa_enabled": true, "privileged": true, "last_login_days": 0,
+     "access_keys": [{"key_id": "AKIAL9EXAMPLE7654321", "age_days": 200}]},
+    {"username": "grace.pm", "mfa_enabled": true, "privileged": false, "last_login_days": 7,
+     "access_keys": []},
+    {"username": "heidi.design", "mfa_enabled": true, "privileged": false, "last_login_days": 4,
+     "access_keys": []},
+    {"username": "ivan.support", "mfa_enabled": false, "privileged": false, "last_login_days": 20,
+     "access_keys": []},
+    {"username": "judy.finance", "mfa_enabled": true, "privileged": false, "last_login_days": 6,
+     "access_keys": []}
+  ]
+}
